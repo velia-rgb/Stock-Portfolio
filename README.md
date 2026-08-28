@@ -7,10 +7,10 @@
 ## Stock/Portfolio Tracker 📑
 
 Invest7 is a Flask web application that allows users to create a paper trading stock portfolio.
-
+ 
 CRUD Features:
 
-- 🟢 [**Create**]: POST a new investment to the portfolio
+-🟢 [**Create**]: POST a new investment to the portfolio
 - 🔍 [**Read**]: GET portfolio investments and fetch stock details using the Finnhub API.
 - ✏️ [**Update**]: POST, update shares by buying or selling, which updates the database.
 - 🗑️ [**Delete**]: DELETE an investment from the portfolio.
@@ -47,3 +47,7 @@ uv sync
 ```
 
 ## Work In Progress 🚧
+
+```python 
+from flask import Flask, render_template, url_for
+```
